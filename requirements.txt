@@ -1,0 +1,6 @@
+customtkinter
+pillow
+matplotlib
+bcrypt
+pyotp
+qrcode
